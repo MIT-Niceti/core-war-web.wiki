@@ -17,41 +17,63 @@
 
 *Note: The textual representation is more updated than the graphic one. It will be updated in the coming days. (25/01/16)*
 
-|   | Brick | Description | Work done % |
-|---|-------|-------------|---|
-| 1 |Back Office|Server side work|0|
-|1.1.|Controllers/Workers|Pieces/Bricks of code doing the real work|0|
-|1.1.1.|Virtual machine|Place where the champions will be able to fight|0|
-|1.1.1.1.|Virtual machine compiled assembly|Detailled definition of the compiled assembly (headers, opcodes, ...)|0|
-|1.1.1.2.|Virtual machine behavior|Detailled definition of the environment and VM behavior|0|
-|1.1.1.3.|Champions interpretation|Champions reading, application of 1.1.1.1.|0|
-|1.1.1.4.|Champions execution|Champions/VM behavior, application of 1.1.1.2.|0|
-|1.1.1.5.|Virtual machines controller|Node.js/C++ bridge; Control the virtual machines clusters|0|
-|1.1.2.|Champion compiler|Translate human assembly language to virtual machine byte-code|0|
-|1.1.2.1.|Virtual machine non-compiled assembly|Detailled definition of the assembly language (before compilation)|0|
-|1.1.2.2.|Virtual machine compiled assembly|Same as 1.1.1.1.|0|
-|1.1.2.3.|Boost.spirit library setup & integration|Setup & integration of this C++ parsing library|0|
-|1.1.2.4.|Assembly to bytecode module|Application of 1.1.2.1. + 1.1.2.2.|0|
-|1.1.2.5.|Bytecode to champion module|Application of 1.1.2.2.|0|
-|1.1.2.6.|Compiler controller|Node.js/C++ bridge; Control the compiler|0|
-|1.1.3.|Database|Persistant storage|0|
-|1.1.3.1.|Server database setup & integration|Setup & integration of Mariadb or MongoDB|0|
-|1.1.3.2.|Sequelize setup & integration|Setup & integration of node.js Sequelize library (ORM)|0|
-|1.1.4.|Users controller|Create/Update/Delete an user|0|
-|1.1.5.|Lobby/Matchmaking controller|Create/Update/Delete/Find a lobby|0|
-|1.2.|Models|Link views and controllers and provide default data|0|
-|1.2.1.|Virtual machines| |0|
-|1.2.1.1.|Status|Get virtual machine and fighting champions status|0|
-|1.2.1.2.|Logs|Get virtual machine and fighting champions logs|0|
-|1.2.2.|Champions| |0|
-|1.2.2.1.|Champions library|Access user personal champions library|0|
-|1.2.2.2.|Champions compilation|Champions compilation status/logs|0|
-|1.2.3.|Matchmaking/Lobby management|Access available lobby datas|0|
-|1.2.4.|Users management|Access user profile/data|0|
-|2|Front Office|Served from web server, executed on client side|0|
-|2.1.|View|Web graphical user interface|0|
-|2.1.1.|Home|Design mock-up & Make the html/css/js graphical interface|0|
-|2.1.2.|User profile|Design mock-up & Make the html/css/js graphical interface|0|
-|2.1.3.|Champions library|Design mock-up & Make the html/css/js graphical interface|0|
-|2.1.4.|Lobby/Matchmaking|Design mock-up & Make the html/css/js graphical interface|0|
-|2.1.5.|Arena/Fight|Design mock-up & Make the html/css/js graphical interface|0|
+|          | Brick                                    | Description                                                                    |
+|----------|------------------------------------------|--------------------------------------------------------------------------------|
+| 1        | Back Office                              | Server side work                                                               |
+| 1.1.     | Controllers/Workers                      | Pieces/Bricks of code doing the real work                                      |
+| 1.1.1.   | Virtual machine                          | Place where the champions will be able to fight                                |
+| 1.1.1.1. | Champions byte-code specifications       | Detailled specifications of the compiled assembly (headers; opcodes; ...)      |
+| 1.1.1.2. | Virtual machine behavior specifications  | Detailled specifications of the VM environment and behavior                    |
+| 1.1.1.3. | Champion interpretation                  | Champions byte-code interpretation; application of 1.1.1.1. specs.             |
+| 1.1.1.4. | Champions execution                      | Champions behavior in VM; application of 1.1.1.2. specs.                       |
+| 1.1.1.5. | Virtual machines controller              | Node.js/C++ bridge; Control the virtual machines clusters; get status and logs |
+| 1.1.2.   | Champion compiler                        | Translate human assembly language to interpretable byte-code                   |
+| 1.1.2.1. | Human assembly language specifications   | Detailled specifications of the human assembly language                        |
+| 1.1.2.2. | Champions byte-code specifications       | Same as 1.1.1.1.                                                               |
+| 1.1.2.3. | Boost.spirit library setup & integration | Setup and integration of this C++ parsing library                              |
+| 1.1.2.4. | Human assembly lexing/parsing            | Lexical/Grammatical analyzer; application of 1.1.2.1. specs.                   |
+| 1.1.2.5. | Lexer/Parser output to byte-code         | Convert the processed data by the parser to byte-code; application of 1.1.2.2. |
+| 1.1.2.6. | Compiler controller                      | Node.js/C++ bridge; Control the compiler; get status and logs                  |
+| 1.1.3.   | Database                                 | Persistant storage                                                             |
+| 1.1.3.1. | Server database setup & integration      | Setup and integration of Mariadb or MongoDB                                    |
+| 1.1.3.2. | Sequelize setup & integration            | Setup and integration of Node.js Sequelize library (Object Relational Mapper)  |
+| 1.1.4.   | Users controller                         | Users data management                                                          |
+| 1.1.4.1. | Create/Get/Delete                        | Create/Get/Delete user                                                         |
+| 1.1.4.2. | Get/Update profile                       | Get/Update user profile                                                        |
+| 1.1.4.3. | Get/Update champions library             | Add/Delete a champion; Get list of all champions                               |
+| 1.1.5.   | Lobby/Matchmaking controller             | Lobbies management                                                             |
+| 1.1.5.1. | Create/Delete lobby                      | Create/Delete a lobby                                                          |
+| 1.1.5.2. | Get/Enter/Exit/Configure lobby           | Get/Configure a lobby; Let a champion enter/exit a lobby                       |
+| 1.1.5.3. | Matchmaking                              | Pick a random and available lobby and make a champion enter in the fight       |
+| 1.1.6.   | Http routing                             | Establish http routes                                                          |
+| 1.1.6.1. | Handle http routes via express.js        | Establish and handle http routes using express.js framework                    |
+| 1.2.     | Models                                   | Link views and controllers and provide default data                            |
+| 1.2.1.   | Arena (virtual machines)                 | Access to virtual machine datas; aka arena                                     |
+| 1.2.1.1. | Status                                   | Access to virtual machine and fighting champions status                        |
+| 1.2.1.2. | Logs                                     | Access to virtual machine and fighting champions logs                          |
+| 1.2.2.   | Champions                                | Access to user champions datas                                                 |
+| 1.2.2.1. | Champions library                        | Access to user champions library                                               |
+| 1.2.2.2. | Champions compilation                    | Access to champions compilation logs and status                                |
+| 1.2.3.   | Matchmaking/Lobby                        | Access available lobbies datas                                                 |
+| 1.2.3.1. | Lobbies                                  | Access to a list of all lobbies available                                      |
+| 1.2.3.2. | Matchmaking                              | Access to a random available lobby and enter in the fight                      |
+| 1.2.4.   | Users                                    | Access user data                                                               |
+| 1.2.4.1. | User profile                             | Access to user profile                                                         |
+| 1.2.4.2. | User champions library                   | Access to user champions library                                               |
+| 2        | Front Office                             | Files served from web server; executed on client side                          |
+| 2.1.     | View                                     | Web graphical user interface                                                   |
+| 2.1.1.   | Home                                     | Website home page                                                              |
+| 2.1.1.1. | Design mock-up                           | Design quick mock-up                                                           |
+| 2.1.1.2. | Make user interface                      | Make the web user interface using Html/Css/AngularJs                           |
+| 2.1.2.   | User profile                             | User profile webpage                                                           |
+| 2.1.2.1. | Design mock-up                           | Same as 2.1.1.1.                                                               |
+| 2.1.2.2. | Make user interface                      | Same as 2.1.1.2.                                                               |
+| 2.1.3.   | Champions library                        | User personal champions library webpage                                        |
+| 2.1.3.1. | Design mock-up                           | Same as 2.1.1.1.                                                               |
+| 2.1.3.2. | Make user interface                      | Same as 2.1.1.2.                                                               |
+| 2.1.4.   | Lobby/Matchmaking                        | Lobby/Matchmaking webpage                                                      |
+| 2.1.4.1. | Design mock-up                           | Same as 2.1.1.1.                                                               |
+| 2.1.4.2. | Make user interface                      | Same as 2.1.1.2.                                                               |
+| 2.1.5.   | Arena/Fight                              | Arena view during fight webpage                                                |
+| 2.1.5.1. | Design mock-up                           | Same as 2.1.1.1.                                                               |
+| 2.1.5.2. | Make user interface                      | Same as 2.1.1.2.                                                               |
