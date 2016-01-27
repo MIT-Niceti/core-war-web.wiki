@@ -15,8 +15,8 @@
 ![Root-to-front-office](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/ressources/WBS_Front-office_v1.1.png)
 
 ## Textual representation
-
-*Note: The textual representation is more updated than the graphic one. It will be updated in the coming days. (25/01/16)*
+*Note: Here is a more readable representation of this sheet/grid on google drive.*  
+<https://docs.google.com/spreadsheets/d/1KsCFmtWlbxJ8lcR7fHfrn3_UVmKUbo-aAOidpY9lwAs/pubhtml>
 
 |          | Brick                                    | Description                                                                    |
 |----------|------------------------------------------|--------------------------------------------------------------------------------|
@@ -36,17 +36,17 @@
 | 1.1.2.5. | Lexer/Parser output to byte-code         | Convert the processed data by the parser to byte-code; application of 1.1.2.2. |
 | 1.1.2.6. | Compiler controller                      | Node.js/C++ bridge; Control the compiler; get status and logs                  |
 | 1.1.3.   | Database                                 | Persistant storage                                                             |
-| 1.1.3.1. | Server database setup & integration      | Setup and integration of Mariadb or MongoDB                                    |
-| 1.1.3.2. | Sequelize setup & integration            | Setup and integration of Node.js Sequelize library (Object Relational Mapper)  |
-| 1.1.4.   | Users controller                         | Users data management                                                          |
+| 1.1.3.1. | Server database setup & integration      | Setup and integration of a MongoDB database                                    |
+| 1.1.3.2. | Sequelize.js setup & integration         | Setup and integration of Node.js Sequelize library (Object Relational Mapper)  |
+| 1.1.4.   | Users controller                         | Users data management using Sequelize.js                                       |
 | 1.1.4.1. | Create/Get/Delete                        | Create/Get/Delete user                                                         |
 | 1.1.4.2. | Get/Update profile                       | Get/Update user profile                                                        |
 | 1.1.4.3. | Get/Update champions library             | Add/Delete a champion; Get list of all champions                               |
-| 1.1.5.   | Lobby/Matchmaking controller             | Lobbies management                                                             |
+| 1.1.5.   | Lobby/Matchmaking controller             | Lobbies management using Sequelize.js                                          |
 | 1.1.5.1. | Create/Delete lobby                      | Create/Delete a lobby                                                          |
 | 1.1.5.2. | Get/Enter/Exit/Configure lobby           | Get/Configure a lobby; Let a champion enter/exit a lobby                       |
 | 1.1.5.3. | Matchmaking                              | Pick a random and available lobby and make a champion enter in the fight       |
-| 1.1.6.   | Http routing                             | Establish http routes                                                          |
+| 1.1.6.   | Http routing                             | Establish http routes to access models data (1.2.*.)                           |
 | 1.1.6.1. | Handle http routes via express.js        | Establish and handle http routes using express.js framework                    |
 | 1.2.     | Models                                   | Link views and controllers and provide default data                            |
 | 1.2.1.   | Arena (virtual machines)                 | Access to virtual machine datas; aka arena                                     |
