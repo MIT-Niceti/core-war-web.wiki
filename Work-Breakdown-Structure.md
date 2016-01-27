@@ -2,16 +2,17 @@
 
 ## Graphical representation
 ### Root (without leaves)
-![WBS_Root](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/master/ressources/WBS_Root-top_v1.0.png)
+![WBS_Root](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/ressources/WBS_Root-top_v1.0.png)
 
 ### Root to back-office leaves
 #### Root to back-office controllers/workers
-![WBS-Root-to-controllers](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/master/ressources/WBS_Back-office-Controllers_v1.0.png)
+![WBS-Root-to-controllers](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/ressources/WBS_Back-office-Controllers_v1.0.png)
+
 #### Root to back-office models
-![WBS-Root-to-models](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/master/ressources/WBS_Back-office-Model_v1.0.png)
+![WBS-Root-to-models](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/ressources/WBS_Back-office-Model_v1.0.png)
 
 ### Root to front-office leaves
-![Root-to-front-office](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/master/ressources/WBS_Front-office_v1.0.png)
+![Root-to-front-office](https://raw.githubusercontent.com/wiki/MIT-Niceti/core-war-web/ressources/WBS_Front-office_v1.0.png)
 
 ## Textual representation
 
